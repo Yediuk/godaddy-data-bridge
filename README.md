@@ -1,6 +1,6 @@
 # GoDaddy Data Bridge
 
-Helper repo for the DomainFlipper app. `tools/fetch.py` downloads the public
+Helper repo for the FlipDomain app. `tools/fetch.py` downloads the public
 GoDaddy Auctions inventory files and builds a compact seed dataset.
 
 Source (no auth required): https://inventory.auctions.godaddy.com/
